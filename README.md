@@ -1,6 +1,6 @@
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-### devkitPro for Wii + SDL + LuaJIT
+### devkitPro build script for Wii + SDL + LuaJIT
 
 uses my lua-ext, lua-gl, lua-image libraries
 
